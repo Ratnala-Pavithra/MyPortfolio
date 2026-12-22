@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <a href="#home" class="logo">Ratnala Pavithra</a>
+
+    <nav id="nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="actions">
+      <button class="top-btn theme-btn" id="themeBtn" aria-label="Switch to dark mode">🌙</button>
+      <button class="top-btn menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Ratnala Pavithra</h1>
+        <p class="role">CSE Student</p>
+        <p class="intro">I build projects that turn ideas into practical solutions.</p>
+        <a href="#projects" class="btn">View my projects</a>
+        <a href="#contact" class="btn btn-outline">Contact me</a>
+      </div>
+
+      <div class="orbit">
+        <div class="photo">
+          <span aria-hidden="true">RP</span>
+          <!-- PROFILE IMAGE: paste your image file name or link inside src="" below.
+               Example: src="profile.jpg" or src="images/my-photo.png" -->
+          <img id="profileImg" src="profile.png" alt="Photo of Ratnala Pavithra">
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <h2>About me</h2>
+      <p class="about-text">I am a Computer Science Engineering student passionate about programming, web development, and artificial intelligence. I enjoy learning new technologies, solving problems, and building projects that turn ideas into practical solutions.</p>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <ul class="skills">
+        <li>C</li>
+        <li>Java</li>
+        <li>Python</li>
+      </ul>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="project">
+          <h3>To-Do List</h3>
+          <p>A simple To-Do List application developed using Python to help users organize and manage their daily tasks. It allows users to add, view, update, and delete tasks, making task management easier and improving productivity.</p>
+          <p class="note">A mini project I built in my 2nd semester.</p>
+        </article>
+
+        <article class="project">
+          <h3>Mining Space Technology</h3>
+          <p>Mining using space technology involves using satellites, robotics, and artificial intelligence to identify and explore mineral resources on Earth, the Moon, and asteroids. It helps improve mineral discovery, reduce risks, and support future space exploration.</p>
+          <ul class="tags">
+            <li>Space Technology</li>
+            <li>Artificial Intelligence</li>
+            <li>Exploration</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Have a question or an opportunity? Send me an email.</p>
+      <p><a class="email" href="mailto:ratnalapavithra7@gmail.com">ratnalapavithra7@gmail.com</a></p>
+      <button class="btn" id="copyBtn">Copy email</button>
+      <p id="copyStatus" role="status"></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; <span id="year"></span> Ratnala Pavithra</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
